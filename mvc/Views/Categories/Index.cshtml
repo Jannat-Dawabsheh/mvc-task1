@@ -1,0 +1,13 @@
+﻿<!Doctype html>
+<html>
+<head>
+</head>
+<body>
+    <h1> All Users</h1>
+
+    @foreach (var item in @Model)
+    {
+        <h2>@item.Name <a href="/categories/details/@item.Id">Details</a></h2>
+    }
+</body>
+</html>
